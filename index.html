@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ronald R Kulei | Telecommunications Engineer</title>
+
+<style>
+:root{
+    --primary:#00c2ff;
+    --secondary:#0f172a;
+    --dark:#020617;
+    --light:#f8fafc;
+    --card:#1e293b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+    background:var(--dark);
+    color:var(--light);
+    line-height:1.6;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(rgba(2,6,23,.85),rgba(2,6,23,.95)),
+    url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+header h1{
+    font-size:4rem;
+    color:var(--primary);
+}
+
+header h2{
+    margin:15px 0;
+    font-weight:400;
+}
+
+header p{
+    max-width:700px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:var(--primary);
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:18px 20px;
+}
+
+nav ul li a:hover{
+    color:var(--primary);
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:var(--primary);
+    font-size:2rem;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:var(--card);
+    padding:20px;
+    border-radius:10px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:var(--primary);
+    text-decoration:none;
+}
+
+footer{
+    background:var(--secondary);
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ronald R Kulei</h1>
+    <h2>Telecommunications Engineer</h2>
+
+    <p>
+        Experienced Telecommunications Engineer specializing in
+        fiber-optic networks, network infrastructure, Huawei routers,
+        routing and switching, deployment, maintenance, and
+        troubleshooting of communication systems.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            I am Ronald R Kulei, a Telecommunications Engineer with
+            expertise in fiber-optic infrastructure, networking, and
+            telecommunications equipment deployment. My experience
+            includes installation, maintenance, troubleshooting, and
+            optimization of communication networks using modern
+            technologies and Huawei networking equipment.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>Fiber Optics</h3>
+            <p>Installation, testing, splicing, maintenance and troubleshooting.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Huawei Equipment</h3>
+            <p>Configuration and management of routers and switches.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Networking</h3>
+            <p>LAN, WAN, TCP/IP, Routing, Switching and Network Design.</p>
+        </div>
+
+        <div class="skill">
+            <h3>Technical Support</h3>
+            <p>Fault diagnosis, maintenance and performance optimization.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>Fiber Network Deployment</h3>
+            <p>
+                Participated in deployment and maintenance of
+                fiber-optic communication infrastructure to deliver
+                reliable high-speed connectivity.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Enterprise Network Configuration</h3>
+            <p>
+                Configured routers, switches and network equipment
+                for efficient and secure business connectivity.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Network Troubleshooting</h3>
+            <p>
+                Diagnosed network faults, improved performance and
+                enhanced system reliability.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Professional Highlights</h2>
+
+    <div class="card">
+        <ul>
+            <li>Telecommunications Infrastructure Deployment</li>
+            <li>Fiber Optic Installation & Maintenance</li>
+            <li>Huawei Router and Switch Configuration</li>
+            <li>Network Monitoring & Optimization</li>
+            <li>Technical Support and Fault Resolution</li>
+            <li>Network Design and Implementation</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="card contact">
+
+        <h3>Ronald R Kulei</h3>
+
+        <p>Email:</p>
+        <p>
+            <a href="mailto:RONNYKULEY333@gmail.com">
+                RONNYKULEY333@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <a href="mailto:ronnykuley333@gmail.com">
+                ronnykuley333@gmail.com
+            </a>
+        </p>
+
+        <br>
+
+        <p>Phone:</p>
+        <p>
+            <a href="tel:+254706128824">
+                +254 706 128 824
+            </a>
+        </p>
+
+        <br>
+
+        <p>Location: Baringo, Kenya</p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ronald R Kulei | Telecommunications Engineer</p>
+</footer>
+
+</body>
+</html>
